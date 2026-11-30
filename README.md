@@ -21,7 +21,8 @@
 
 ## Features
 <!--List the standout features of your project and what makes it unique.-->
-- **Damage Dealt per Combat Tracked**: Able to see damage amount dealt by the player/players for .
+- **Damage Dealt per Combat Tracked**: Able to see damage amount dealt by the player/players for each individual combat.
+- **Damage Taken per Combat Tracked**: Able to track damage taken by each player per combat. This also keeps track of Ironclad self damage.
 
 ## Visuals
 <!--*Insert images or gifs showing your project in action. Consider before/after shots, workflows, or demos.*-->
