@@ -45,10 +45,13 @@
 3. Once installed, navigate to extensions. Download the extension named Live Server to view live changes made to the code base.
 4. Right click on the file you want to open with Live Server, then select the Live Server option to view live changes.
 
-Steps(Mac OS): 
+Steps (Mac OS): 
 1. Navigate to ~/Library/Application\ Support/steam/steamapps/common/Slay\ the\ Spire\ 2/SlayTheSpire2.app/Contents/Resources/data_sts2_macos_arm64/sts2.dll.
 2. The asset pack is at ~/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents/Resources/Slay the Spire 2.pck.
 3. Make copies of 0Harmony.dll and sts2.dll to a different directory. This is to prevent interference with and overwriting the original files.
+
+Steps (Windows): 
+1. Navigate to C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64 to locate the 0Harmondy.dll and sts2.dll files.
 
 ### Server install (Ubuntu)
 `install.sh` sets up everything the live site needs on a fresh Ubuntu server (tested on 26.04 LTS): the system packages, a Python virtual environment, the MySQL database and address table, the `python_server` service and the nginx site.
