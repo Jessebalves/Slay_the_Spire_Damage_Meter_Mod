@@ -69,4 +69,6 @@ Our system uses Flask on the backend. The easiest way to help is to add your tow
 
 ## Acknowledgments
 <!--*Credits to individuals or resources that helped you during the project.*-->
-- The Architect and the Slay the Spire 2 Team (Mega Crit). 
+- Mega Crit
+- The Architect
+- https://github.com/jiegec/STS2FirstMod/tree/master 
