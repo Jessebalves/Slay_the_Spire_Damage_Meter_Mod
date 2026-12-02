@@ -39,7 +39,7 @@
 
 ## What I Learned
 <!-- Highlight specific skills or concepts you learned or improved upon while working on this project. This section should directly address potential employer interests. -->
-- **Concept 1**: Description.
+- **Decompiling**: How to use the .NET SDK and ilspycmd to decompile software.
 
 ## Setup and Installation
 <!--*Provide a clear, step-by-step guide to set up the project locally.*-->
@@ -53,16 +53,15 @@ Steps (Windows):
 1. Navigate to C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64 to locate the 0Harmondy.dll and sts2.dll files.
 
 ## Usage
-*This project has limited usage due to restricted API keys and security behind our own database. Users can connect their own database through the python file running flask.*
+*If you would like to use this mod for yourself, follow the instructions in the Setup and Installation section for your corresponding operating system.*
 
 ## Code Examples
 <!-- *Show small, but significant snippets of code from your project.* -->
-<img width="598" height="812" alt="Screenshot 2026-08-07 131721" src="https://github.com/user-attachments/assets/360b9c12-0eaf-4b01-9e45-fbe4ffc56df0" />
 
 
 ## How to Contribute
 <!--*Encourage contributions and provide guidelines for how others can help.*-->
-Our system uses Flask on the backend. The easiest way to help is to add your town: write its rules in `towns/<town>.json` and its street list in `data/<town>.csv`, as described in [towns/README.md](towns/README.md). A new pickup type, such as grass and leaves, is one more entry in the town's file and shows up as its own row in the table.
+
 
 ## Contact
 <!--- *First and last name* - *Email address*-->
