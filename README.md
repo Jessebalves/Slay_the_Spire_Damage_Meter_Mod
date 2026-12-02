@@ -23,9 +23,9 @@
 <!--List the standout features of your project and what makes it unique.-->
 - **Damage Dealt per Combat Tracked**: Able to see damage amount dealt by the player/players for each individual combat.
 - **Damage Taken per Combat Tracked**: Able to track damage taken by each player per combat. This also keeps track of Ironclad self damage.
-- **Damage Dealt over Time: Tracks all damage dealt by each player over the entire run.**:
-- **Damage Taken over Time: Tracks all incoming damage from enemies, self inflicting damage, and damage from events over the entire run.
-- **Cards Played Displayed: Hovering over players name in damage meter displays cards that were played that turn. 
+- **Damage Dealt over Time:** Tracks all damage dealt by each player over the entire run.
+- **Damage Taken over Time:** Tracks all incoming damage from enemies, self inflicting damage, and damage from events over the entire run.
+- **Cards Played Displayed:** Hovering over players name in damage meter displays cards that were played that turn. 
 
 ## Visuals
 <!--*Insert images or gifs showing your project in action. Consider before/after shots, workflows, or demos.*-->
