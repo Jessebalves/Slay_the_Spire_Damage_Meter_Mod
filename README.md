@@ -66,7 +66,6 @@ Steps (Windows):
 ## Contact
 <!--- *First and last name* - *Email address*-->
 - *Jesse Alves* - *jessebalves@gmail.com*
-- *Daniel Lordelo* - *daniellordelo@gmail.com*
 <!--- *Any other contact information*-->
 
 ## Acknowledgments
