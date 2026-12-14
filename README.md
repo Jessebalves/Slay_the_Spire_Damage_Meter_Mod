@@ -39,7 +39,7 @@
 
 ## What I Learned
 <!-- Highlight specific skills or concepts you learned or improved upon while working on this project. This section should directly address potential employer interests. -->
-- **Decompiling**: How to use the .NET SDK and ilspycmd to decompile software.
+- **Decompiling**: How to use the .NET SDK and ilspycmd to decompile .NET C# assemblies.
 
 ## Setup and Installation
 <!--*Provide a clear, step-by-step guide to set up the project locally.*-->
