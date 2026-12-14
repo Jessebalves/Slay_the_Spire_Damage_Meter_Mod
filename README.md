@@ -48,9 +48,14 @@ Steps (Mac OS):
 1. Navigate to ~/Library/Application\ Support/steam/steamapps/common/Slay\ the\ Spire\ 2/SlayTheSpire2.app/Contents/Resources/data_sts2_macos_arm64/sts2.dll.
 2. The asset pack is at ~/Library/Application Support/Steam/steamapps/common/Slay the Spire 2/SlayTheSpire2.app/Contents/Resources/Slay the Spire 2.pck.
 3. Make copies of 0Harmony.dll and sts2.dll to a different directory. This is to prevent interference with and overwriting the original files.
+4. Download the .NET Software Development Kit (.NET SDK) at https://dotnet.microsoft.com/en-us/download
+5. After the .NET SDK is installed, run the command `dotnet tool install -g ilspycmd`
 
 Steps (Windows): 
 1. Navigate to C:\Program Files (x86)\Steam\steamapps\common\Slay the Spire 2\data_sts2_windows_x86_64 to locate the 0Harmondy.dll and sts2.dll files.
+2. Make copies of 0Harmony.dll and sts2.dll to a different directory. This is to prevent interference with and overwriting the original files.
+3. Download the .NET Software Development Kit (.NET SDK) at https://dotnet.microsoft.com/en-us/download
+4. After the .NET SDK is installed, run the command `dotnet tool install -g ilspycmd`
 
 ## Usage
 *If you would like to use this mod for yourself, follow the instructions in the Setup and Installation section for your corresponding operating system.*
